@@ -117,6 +117,10 @@ export function About() {
                   <img
                     src={content.about.photo.src}
                     alt={content.about.photo.alt}
+                    width="827"
+                    height="938"
+                    loading="lazy"
+                    decoding="async"
                     onError={() => setImageError(true)}
                     className="h-full w-full object-cover object-top"
                   />

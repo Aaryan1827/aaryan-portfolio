@@ -21,7 +21,7 @@ export function Footer() {
             </p>
           )}
           {content.footer.builtWith && (
-            <p className="small-text font-mono text-text-muted/75">
+            <p className="small-text font-mono text-text-muted">
               {content.footer.builtWith}
             </p>
           )}
