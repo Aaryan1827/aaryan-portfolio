@@ -13,10 +13,6 @@ Personal portfolio built with React, Vite, Tailwind CSS and Framer Motion.
 
 [https://aaryan-portfolio-five.vercel.app/](https://aaryan-portfolio-five.vercel.app/)
 
-## Preview
-
-_Placeholder: add a screenshot at `docs/screenshot.png` to display a preview here._
-
 ## Features
 
 - Animated network-of-nodes canvas background with data-packet pulses and cursor interaction
